@@ -6,14 +6,9 @@ The Family Recipe Book plugin introduces the following features.
 Name: `family_recipe_book`
 
 ## Custom Taxonomies
-Name: `recipe_creator`
-Nice name: Creator
-
-Name: `meal`
-Nice name: Meal Type
-
-Name: `cuisine_type`
-Nice name: Cuisine
+* Name: `recipe_creator`
+* Name: `meal`
+* Name: `cuisine_type`
 
 **These features are defines in Advanced Custom Fields.**
 
