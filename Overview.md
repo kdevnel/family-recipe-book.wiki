@@ -10,7 +10,7 @@ Name: `family_recipe_book`
 * Name: `meal`
 * Name: `cuisine_type`
 
-**These features are defines in Advanced Custom Fields.**
+**These features are defined in Advanced Custom Fields.**
 
 ## Ingredients
 The fields relating to the ingredients for a recipe. Ingredients are divided into groups based on the recipe part they're for and contain:
